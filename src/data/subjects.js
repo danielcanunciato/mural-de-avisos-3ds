@@ -67,7 +67,26 @@ let __PROGRAMACAO_FRONTEND = [];
 let __PROGRAMACAO_BACKEND = [];
 
 // ULTIMO ID: 1006
-let __VERSIONAMENTO_DE_CODIGO = [];
+let __VERSIONAMENTO_DE_CODIGO = [
+      {
+        id: 1007,
+        subject: "versionamento",
+        summary: "Semana 21",
+        items: [
+            "Criar um wireframe de portfólio formato profissional",
+            "Criar um documento word contendo os itens abaixo",
+            "",
+            "1. Link do repositório",
+            "2. Print do bash (dos comandos git)",
+            "3. Print do merge sendo realizado"
+        ],
+        deadline: "06/10/2026",
+        priority: false,
+        expired: false,
+        big: true,
+        concluded: false,
+    },
+];
 
 // ATIVIDADES DA ESCOLA / SEDUC-SP
 // ULTIMO ID: 1102
